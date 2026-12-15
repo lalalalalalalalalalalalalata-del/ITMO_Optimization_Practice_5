@@ -1,0 +1,25 @@
+# Локальное окружение и кэш Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Настройки редакторов и файлы macOS
+.idea/
+.vscode/
+.DS_Store
+._*
+
+# Временные файлы и журналы
+*.tmp
+*.temp
+*.bak
+*.swp
+*.swo
+*~
+*.log
+*.log.*
+tmp/
