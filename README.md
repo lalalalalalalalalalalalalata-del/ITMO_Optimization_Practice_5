@@ -193,6 +193,14 @@ python run.py --func ackley --seed 1 --runs 30 --nfe 10000
 python report_plots.py
 ```
 
+**Сравнение методов**
+
+Скрипт сравнивает SA, PL и гибрид SA + PL. График сохраняется в [`img/battle.png`](img/battle.png).
+
+```bash
+python battle.py
+```
+
 ## 9. Код и использованные источники
 
 **Файлы проекта:**
